@@ -1,0 +1,17 @@
+# es
+#protocol: https
+#
+#esConfig:
+#  elasticsearch.yml: |
+#    xpack.security.enabled: true
+#    xpack.security.http.ssl:
+#      enabled: true
+
+# kibana
+elasticsearchHosts: "https://elasticsearch-master:9200"
+
+kibanaConfig:
+  kibana.yml: |
+    server.basePath: "/kibana"
+    server.rewriteBasePath: true
+    elasticsearch.ssl.verificationMode: none
